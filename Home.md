@@ -11,8 +11,15 @@ This wiki consists of lists of software development tools that will be used to d
 <img width="1305" alt="Screenshot 2566-08-16 at 21 59 58" src="https://github.com/NickKhunapoj/myFridge/assets/93870412/811e9575-126d-48a4-97c0-c74cc349748c">
 
 ## Cloud for App Deployment
+1. **Register an account on MS Azure:**
 
 ## Development Framework 
+
+1. **Front end**
+   *For the front end we use Angular as the main program.
+
+2. **Back end**
+   *For the back end we use Django as the main program.
 
 ## Software Tools and Library
 
