@@ -21,6 +21,10 @@ This wiki consists of lists of software development tools that will be used to d
 2. **Back end**
    * For the back end we use Django as the main program.
 
+   2.1. At first, we can install the Django program and its package on the command prompt on your window by searching the search bar on the bottom left of your screen by opening command prompt and then typing the command as in the pictures below.
+
+   2.2. Second, Django can be run on VS Code (Visual Studio Code) program so we used to download VS code.
+
 ## Software Tools and Library
 
 1. **Discord:**
