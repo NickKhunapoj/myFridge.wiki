@@ -16,9 +16,7 @@ This wiki consists of lists of software development tools that will be used to d
 
 ## Software Tools and Library
 
-1. **Register an account on Discord:**
-* Go to [Discord](https://discord.com/) and you can choose between downloading for window or opening Discord in your browser. If you use a browser version like ours, you can start by clicking the log-in button at the top right.
-![Dis 1](https://github.com/NickKhunapoj/myFridge/assets/141995852/594bebe5-4fcc-4c27-9a67-c03f3635300e)
+1. **Register an account on Discord:**   * Go to [Discord](https://discord.com/) and you can choose between downloading for window or opening Discord in your browser. If you use a browser version like ours, you can start by clicking the log-in button at the top right.   ![Dis 1](https://github.com/NickKhunapoj/myFridge/assets/141995852/594bebe5-4fcc-4c27-9a67-c03f3635300e)
 
 2. 
 
