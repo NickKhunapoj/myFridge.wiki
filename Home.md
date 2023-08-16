@@ -16,10 +16,10 @@ This wiki consists of lists of software development tools that will be used to d
 ## Development Framework 
 
 1. **Front end**
-   *For the front end we use Angular as the main program.
+   * For the front end we use Angular as the main program.
 
 2. **Back end**
-   *For the back end we use Django as the main program.
+   * For the back end we use Django as the main program.
 
 ## Software Tools and Library
 
