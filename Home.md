@@ -15,8 +15,9 @@ This wiki consists of lists of software development tools that will be used to d
 ## Development Framework 
 
 ## Software Tools and Library
+
 1. **Register an Account on Discord:**
-* Go to [GitHub](https://discord.com/) and you can choose between download for window or open discord in your browser. If you use a browser version like ours, you can start by clicking the log-in button at the top right.
+   * Go to [Discord](https://discord.com/) and you can choose between downloading for window or opening Discord in your browser. If you use a browser version like ours, you can start by clicking the log-in button at the top right.
 
 2. 
 
