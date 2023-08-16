@@ -5,7 +5,6 @@ This wiki consists of lists of software development tools that will be used to d
 ## Source Code Control Registration and Configuration
 
 1. **Register an account on GitHub:**
-
    * Go to [GitHub](https://github.com/) and sign up for a new account.
 <img width="1305" alt="Screenshot 2566-08-16 at 21 54 21" src="https://github.com/NickKhunapoj/myFridge/assets/93870412/1035f5f1-696e-4922-bd89-2066c6810cb2">
 
