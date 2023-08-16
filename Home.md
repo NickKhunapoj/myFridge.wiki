@@ -15,6 +15,10 @@ This wiki consists of lists of software development tools that will be used to d
 ## Development Framework 
 
 ## Software Tools and Library
+1. **Register an Account on Discord:**
+* Go to [GitHub](https://discord.com/) and you can choose between download for window or open discord in your browser. If you use a browser version like ours, you can start by clicking the log-in button at the top right.
+
+2. 
 
 
 
@@ -26,8 +30,8 @@ This wiki consists of lists of software development tools that will be used to d
 ให้นักศึกษาเตรียมตัวในการทำ Project โดยศึกษาเครื่องมือต่าง ๆ ดังนี้ 
 1. Source Code repository หรือ Source Code Control (Github)
 2. Cloud for App Deployment (MS Azure)
-3. Development Framework 
-4. Software Tools and Library
+3. Development Framework (Angular Front end, Django Back end)
+4. Software Tools and Library (Discord?)
 
 ให้สรุปเครื่องมือที่ใช้ทั้ง 4 ข้อทำเป็นรายงาน โดยการเขียนบน Wiki ของโปรเจคบนหน้า Github
 โดยในรายงานให้อธิบาย
