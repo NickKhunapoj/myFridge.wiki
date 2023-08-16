@@ -4,7 +4,7 @@ This wiki consists of lists of software development tools that will be used to d
 
 ## Source Code Control Registration and Configuration
 
-1. **Register an Account on GitHub:**
+1. **Register an account on GitHub:**
    * Go to [GitHub](https://github.com/) and sign up for a new account.
 <img width="1305" alt="Screenshot 2566-08-16 at 21 54 21" src="https://github.com/NickKhunapoj/myFridge/assets/93870412/1035f5f1-696e-4922-bd89-2066c6810cb2">
 
@@ -16,8 +16,9 @@ This wiki consists of lists of software development tools that will be used to d
 
 ## Software Tools and Library
 
-1. **Register an Account on Discord:**
+1. **Register an account on Discord:**
    * Go to [Discord](https://discord.com/) and you can choose between downloading for window or opening Discord in your browser. If you use a browser version like ours, you can start by clicking the log-in button at the top right.
+![Dis 1](https://github.com/NickKhunapoj/myFridge/assets/141995852/594bebe5-4fcc-4c27-9a67-c03f3635300e)
 
 2. 
 
