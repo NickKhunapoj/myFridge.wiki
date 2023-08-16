@@ -2,13 +2,23 @@
 
 This wiki consists of lists of software development tools that will be used to develop this project and how to register and configure it. These tools include a Source Code Repository, a Cloud platform for App Deployment, a Development Framework, and Software Tools and Libraries.
 
-## Source Code Control  Registration and Configuration
+## Source Code Control Registration and Configuration
 
 1. **Register an Account on GitHub:**
    * Go to [GitHub](https://github.com/) and sign up for a new account.
 <img width="1305" alt="Screenshot 2566-08-16 at 21 54 21" src="https://github.com/NickKhunapoj/myFridge/assets/93870412/1035f5f1-696e-4922-bd89-2066c6810cb2">
 
 <img width="1305" alt="Screenshot 2566-08-16 at 21 59 58" src="https://github.com/NickKhunapoj/myFridge/assets/93870412/811e9575-126d-48a4-97c0-c74cc349748c">
+
+## Cloud for App Deployment
+
+## Development Framework 
+
+## Software Tools and Library
+
+
+
+
 
 ขี้เกียจละ....
 
