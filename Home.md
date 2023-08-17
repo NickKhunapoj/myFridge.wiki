@@ -9,4 +9,3 @@ This wiki consists of lists of software development tools that will be used to d
 * [03 Development Frameworks](https://github.com/NickKhunapoj/myFridge/wiki/03-Development-Frameworks)
 * [04 Software Tools and Library](https://github.com/NickKhunapoj/myFridge/wiki/04-Software-Tools-and-Library)
 
-![output-onlinegiftools](https://github.com/NickKhunapoj/myFridge/assets/93870412/ec5d244b-e1a5-40aa-ab1a-98f7503407c1)
