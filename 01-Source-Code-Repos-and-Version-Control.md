@@ -1,4 +1,4 @@
-#Source Code Control Registration and Configuration (GitHub)
+# Source Code Control Registration and Configuration (GitHub)
 > Don't spell GitHub to [GutHib](https://guthib.com/) 😅
 ## How to register a new GitHub account
 1. Go to ~~GutHib~~ [GitHub Website](www.github.com) and select Sign Up if you don't have an account.
