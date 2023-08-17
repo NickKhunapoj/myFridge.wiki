@@ -2,13 +2,33 @@
 
 This wiki consists of lists of software development tools that will be used to develop this project and how to register and configure it. These tools include a Source Code Repository, a Cloud platform for App Deployment, a Development Framework, and Software Tools and Libraries.
 
-## Source Code Control Registration and Configuration
+## Source Code Control Registration and Configuration (GitHub)
+### These are the steps that you need to do to get started with GitHub.
+1. Go to [GitHub Website](www.github.com) and select Sign Upif you don't have an account.
+<img width="1496" alt="Screenshot 2566-08-17 at 10 26 21" src="https://github.com/NickKhunapoj/myFridge/assets/93870412/0b096c46-7866-46d2-a3a8-2f7f71a5a67f">
 
-1. **Register an account on GitHub:**
-   * Go to [GitHub](https://github.com/) and sign up for a new account.
-<img width="1305" alt="Screenshot 2566-08-16 at 21 54 21" src="https://github.com/NickKhunapoj/myFridge/assets/93870412/1035f5f1-696e-4922-bd89-2066c6810cb2">
+2. Fill in your information and submit.
+<img width="1496" alt="Screenshot 2566-08-17 at 10 29 04" src="https://github.com/NickKhunapoj/myFridge/assets/93870412/fbe68ba9-d227-44ce-ba94-b6582f150ef1">
 
-<img width="1305" alt="Screenshot 2566-08-16 at 21 59 58" src="https://github.com/NickKhunapoj/myFridge/assets/93870412/811e9575-126d-48a4-97c0-c74cc349748c">
+Congratulations! You've successfully created your GitHub account.
+
+### How to create your repository
+
+1. In the upper-right corner of any page, use the drop-down menu, and select New Repository.
+<img width="258" alt="Screenshot 2566-08-17 at 10 40 54" src="https://github.com/NickKhunapoj/myFridge/assets/93870412/b876b4ac-0b59-44bf-a8dd-c6c640273f09">
+
+2. Type a name for your repository. For example, "hello-world". Optionally, add a description of your repository.
+<img width="1496" alt="Screenshot 2566-08-17 at 10 42 47" src="https://github.com/NickKhunapoj/myFridge/assets/93870412/55fef564-6759-4d0c-bcf5-80312e6cd556">
+
+3. Select Initialize this repository with a README.
+<img width="963" alt="Screenshot 2566-08-17 at 10 43 12" src="https://github.com/NickKhunapoj/myFridge/assets/93870412/bd0da1f8-dd90-49df-9ac2-84fd4918873e">
+
+4. Click Create Repository.
+
+Congratulations! You've successfully created your first repository and initialized it with a README file.
+
+When you created your new repository, you initialized it with a README file. README files are a great place to describe your project in more detail, or add some documentation such as how to install or use your project. The contents of your README file are automatically shown on the front page of your repository. For more information about how to write README.md file, please visit [GitHub Docs](https://docs.github.com/en/get-started/quickstart/create-a-repo).
+
 
 ## Cloud for App Deployment
 1. **Register an account on MS Azure:**
