@@ -1,6 +1,6 @@
 # Development Framework
 
-** We use our own tech stack, DAMN. **
+##We use our own tech stack, DAMN.**
 * D -> Django: a back-end web framework
 * A -> Angular: a front-end framework
 * M -> MongoDB: No SQL Database
