@@ -3,8 +3,8 @@
 This wiki consists of lists of software development tools that will be used to develop this project and how to register and configure it. These tools include a Source Code Repository, a Cloud platform for App Deployment, a Development Framework, and Software Tools and Libraries.
 
 ## Source Code Control Registration and Configuration (GitHub)
-### These are the steps that you need to do to get started with GitHub.
-1. Go to [GitHub Website](www.github.com) and select Sign Upif you don't have an account.
+### How to register a new GitHub account
+1. Go to [GitHub Website](www.github.com) and select Sign Up if you don't have an account.
 <img width="1496" alt="Screenshot 2566-08-17 at 10 26 21" src="https://github.com/NickKhunapoj/myFridge/assets/93870412/0b096c46-7866-46d2-a3a8-2f7f71a5a67f">
 
 2. Fill in your information and submit.
