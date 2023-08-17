@@ -1,4 +1,11 @@
-# Development Framework 
+# Development Framework
+
+** We use our own tech stack, DAMN.
+* D -> Django: a back-end web framework
+* A -> Angular: a front-end framework
+* M -> MongoDB: No SQL Database
+* N -> Node.js: an open-source cross-platform server
+
 For the front end, we use **Angular CLI**. For the back end, we use **Django**.
 ## How to install and run Angular CLI
 > Angular can be run on Node JS, so we have to download the Node JS program first. If you didn't do it yet you can click here [Node JS](https://github.com/NickKhunapoj/myFridge/wiki/04-Software-Tools-and-Library/#node-js)
