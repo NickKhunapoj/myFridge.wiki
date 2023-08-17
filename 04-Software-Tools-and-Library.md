@@ -9,5 +9,4 @@
 
 3. You have to fill in credentials in all blocks and click continue to create an account
 <img align="left" src="https://github.com/NickKhunapoj/myFridge/assets/141995852/3e64a211-d747-4d8a-b003-6d0108351ec1">
-
-   And then, congratulations! Now you can continue to use Discord as a communication app and cooperate with your group work.
+And then, congratulations! Now you can continue to use Discord as a communication app and cooperate with your group work.
