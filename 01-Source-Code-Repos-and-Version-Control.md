@@ -1,11 +1,11 @@
 # Source Code Control Registration and Configuration (GitHub)
-> Don't spell GitHub to [GutHib](https://guthib.com/) 😅
+> The most popular source code repository and control system, GitHub
 ## How to register a new GitHub account
-1. Go to ~~GutHib~~ [GitHub Website](www.github.com) and select Sign Up if you don't have an account.
-<img width="1496" alt="Screenshot 2566-08-17 at 10 26 21" src="https://github.com/NickKhunapoj/myFridge/assets/93870412/0b096c46-7866-46d2-a3a8-2f7f71a5a67f">
+1. Go to [GitHub Website](www.github.com) and select Sign Up if you don't have an account.
+<img width="1485" alt="Screenshot 2566-08-17 at 22 19 30" src="https://github.com/NickKhunapoj/myFridge/assets/93870412/3c153ad8-44ec-4062-987a-1358cf4918b5">
 
 2. Fill in your information and submit.
-<img width="1496" alt="Screenshot 2566-08-17 at 10 29 04" src="https://github.com/NickKhunapoj/myFridge/assets/93870412/fbe68ba9-d227-44ce-ba94-b6582f150ef1">
+<img width="1485" alt="Screenshot 2566-08-17 at 22 20 32" src="https://github.com/NickKhunapoj/myFridge/assets/93870412/311737aa-0c49-43d3-9829-ad80faa56a6b">
 
 Congratulations! You've successfully created your GitHub account.
 
