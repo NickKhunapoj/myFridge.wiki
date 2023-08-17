@@ -1,4 +1,13 @@
 # Software Tools and Library
 
-1. **Discord:**
-   * Go to [Discord](https://discord.com/) and you can choose between downloading for Windows or opening Discord in your browser. If you use a browser version like ours, you can start by clicking the log-in button at the top right and then filling in your credentials and now you can continue to use Discord as a communication app and cooperate for your group work.
+## Discord:
+1. Go to [Discord](https://discord.com/) and you can choose between downloading for Windows or opening Discord in your browser. If you use a browser version like ours, you can start by clicking Open Discord in your browser on the right button.
+![Dis 1](https://github.com/NickKhunapoj/myFridge/assets/141995852/4b763ff9-fb81-4973-a011-643d63162ebd)
+
+2. After that, if you already have an account you can fill in your information and continue to use Discord but if not, you can click on the register button below the Login button to create a new account.
+![Dis 2](https://github.com/NickKhunapoj/myFridge/assets/141995852/f6fed4e8-eade-469b-ae02-583f05bd175a)
+
+3. You have to fill in credentials in all blocks and click continue to create an account
+![Dis 3](https://github.com/NickKhunapoj/myFridge/assets/141995852/3e64a211-d747-4d8a-b003-6d0108351ec1)
+
+And then, congratulations! Now you can continue to use Discord as a communication app and cooperate with your group work.
