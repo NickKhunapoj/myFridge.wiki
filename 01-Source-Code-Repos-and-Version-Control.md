@@ -12,15 +12,16 @@ Congratulations! You've successfully created your GitHub account.
 ## How to create your repository
 
 1. In the upper-right corner of any page, use the drop-down menu, and select New Repository.
-<img width="258" alt="Screenshot 2566-08-17 at 10 40 54" src="https://github.com/NickKhunapoj/myFridge/assets/93870412/b876b4ac-0b59-44bf-a8dd-c6c640273f09">
+<img width="242" alt="Screenshot 2566-08-17 at 22 38 02" src="https://github.com/NickKhunapoj/myFridge/assets/93870412/3104ab85-b05e-4c29-a35c-9fb69cc8d7b5">
 
 2. Type a name for your repository. For example, "hello-world". Optionally, add a description of your repository.
-<img width="1496" alt="Screenshot 2566-08-17 at 10 42 47" src="https://github.com/NickKhunapoj/myFridge/assets/93870412/55fef564-6759-4d0c-bcf5-80312e6cd556">
+<img width="758" alt="Screenshot 2566-08-17 at 22 39 14" src="https://github.com/NickKhunapoj/myFridge/assets/93870412/b0aab28a-33b5-4bca-b836-6a41d4fa2ccf">
 
 3. Select Initialize this repository with a README.
-<img width="963" alt="Screenshot 2566-08-17 at 10 43 12" src="https://github.com/NickKhunapoj/myFridge/assets/93870412/bd0da1f8-dd90-49df-9ac2-84fd4918873e">
+<img width="526" alt="Screenshot 2566-08-17 at 22 39 38" src="https://github.com/NickKhunapoj/myFridge/assets/93870412/b368d469-2c1f-433d-b5dd-6d93b79d4111">
 
 4. Click Create Repository.
+<img width="224" alt="Screenshot 2566-08-17 at 22 39 46" src="https://github.com/NickKhunapoj/myFridge/assets/93870412/0ccb8d11-8fb3-4ccb-b077-2d81c2cf8a69">
 
 Congratulations! You've successfully created your first repository and initialized it with a README file.
 
