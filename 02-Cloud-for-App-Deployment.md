@@ -7,6 +7,6 @@
 <img width="1485" alt="Screenshot 2566-08-17 at 22 44 14" src="https://github.com/NickKhunapoj/myFridge/assets/93870412/b777e9e5-3d46-4659-bffa-3902108b0b02">
 
 3. Select “I agree to the subscription agreement, offer details, Azure Dev Tools for Teaching agreement and privacy statement” and Accept terms and conditions.
-<img align="left" src="https://github.com/NickKhunapoj/myFridge/assets/93870412/a5ae9871-0c0b-4080-82ec-dbbe8045d243">
+<img src="https://github.com/NickKhunapoj/myFridge/assets/93870412/a5ae9871-0c0b-4080-82ec-dbbe8045d243">
 
 Congratulations! You've successfully verified and created your Microsoft Azure Account.
