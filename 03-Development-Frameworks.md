@@ -1,17 +1,16 @@
 # Development Framework 
-For the front end, we use Angular CLI. For the back end, we use Django.
+For the front end, we use **Angular CLI**. For the back end, we use **Django**.
 ## How to install and run Angular CLI
-0. Angular can be run on Node JS so we have to download the Node JS program first.
+> Angular can be run on Node JS so we have to download the Node JS program first.
 1. Go to [Node JS Website](https://nodejs.org/en) and select Download the latest features.
 ![Node 1](https://github.com/NickKhunapoj/myFridge/assets/141995852/9262d095-284b-444d-ac37-54b151061f80)
-
 
 2. After downloading Node JS, finish up with the basic setting.
 
 3. Go to [Angular.io Website](https://angular.io/) and click get started
 
 ## How to install and run the Django program
-0. Django can be run on VS Code program (Visual Studio Code) so we have to download VS code first.
+> Django can be run on VS Code program (Visual Studio Code) so we have to download VS code first.
 1. Go to [Visual Studio Code Website](https://code.visualstudio.com/) and select Download for Windows.
 ![VS 1](https://github.com/NickKhunapoj/myFridge/assets/141995852/8fae4644-e090-4238-95d8-8c918f7f64b0)
 
