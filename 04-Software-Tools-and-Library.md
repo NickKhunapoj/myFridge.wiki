@@ -4,11 +4,10 @@
 ## Node JS:
 > Node JS is the program that is used to execute JavaScript code and it enables developers to build scalable and efficient network applications.
 1. Go to [Node JS Website](https://nodejs.org/en) and select Download the latest features.
-<img align="left" src="https://github.com/NickKhunapoj/myFridge/assets/141995852/9262d095-284b-444d-ac37-54b151061f80">
+<img align="left" src="https://github.com/NickKhunapoj/myFridge/assets/141995852/4b57e7d9-2935-4fe5-a833-d399098180a9">
 
 2. After downloading Node JS, finish up with the basic setting.
-<img align="left" src="https://github.com/NickKhunapoj/myFridge/assets/141995852/931c82a9-fd26-4c49-a50e-67db641b6f2c">
-
+<img align="left" src="https://github.com/NickKhunapoj/myFridge/assets/141995852/73739c57-e380-4045-ba87-12ee1ae1067c">
 
 And then, congratulations! Now you can use Node JS to execute your application!
 
