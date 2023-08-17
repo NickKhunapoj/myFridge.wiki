@@ -1,4 +1,28 @@
 # Software Tools and Library
+>This library explains about tools we use in making applications and how to install them.
+
+## Node JS:
+> Node JS is the program that is used to execute JavaScript code and it enables developers to build scalable and efficient network applications.
+1. Go to [Node JS Website](https://nodejs.org/en) and select Download the latest features.
+<img align="left" src="https://github.com/NickKhunapoj/myFridge/assets/141995852/9262d095-284b-444d-ac37-54b151061f80">
+
+2. After downloading Node JS, finish up with the basic setting.
+
+And then, congratulations! Now you can use Node JS to execute your application!
+
+## Visual Studio Code 
+> Visual Studio Code or VS Code is a worldwide program that can execute a lot of programming languages.
+1. Go to [Visual Studio Code Website](https://code.visualstudio.com/) and select Download for Windows.
+<img align="left" src="https://github.com/NickKhunapoj/myFridge/assets/141995852/8fae4644-e090-4238-95d8-8c918f7f64b0">
+
+2. Select a place to store the program data.
+<img align="left" src="https://github.com/NickKhunapoj/myFridge/assets/141995852/ec7a4d4a-7bf8-4d04-877f-94b60bf7687f">
+
+3. Make a setup for additional tasks, then finish the installation for VS Code.
+<img align="left" src="https://github.com/NickKhunapoj/myFridge/assets/141995852/f2f8da8c-fd22-41a1-8967-a6019dfd85a3">
+<img align="left" src="https://github.com/NickKhunapoj/myFridge/assets/141995852/de513b09-0b06-4ff8-a4a8-38217448089a">
+
+And then, congratulations! Now you can use VS Code to execute your application!
 
 ## Discord:
 > Discord is the easiest app for communicating while working and sharing information in a group.
