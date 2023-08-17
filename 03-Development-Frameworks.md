@@ -10,9 +10,6 @@ For the front end, we use **Angular CLI**. For the back end, we use **Django**.
 ## How to install and run Angular CLI
 > Node.js and npm (Node Package Manager) should be installed on your system. If you didn't do it yet, you can download and install it from the [Node.js official website](https://nodejs.org/).
 
-**Prerequisites:**
-- Node.js and npm (Node Package Manager) should be installed on your system. You can download them from the official Node.js website: https://nodejs.org/
-
 1. Open your system's terminal (Command Prompt on Windows or Terminal on macOS/Linux) and run the following command to install Angular CLI globally on your system:
 
    ```bash
