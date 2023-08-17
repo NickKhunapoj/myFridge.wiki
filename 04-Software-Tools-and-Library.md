@@ -7,12 +7,13 @@
 <img align="left" src="https://github.com/NickKhunapoj/myFridge/assets/141995852/4b57e7d9-2935-4fe5-a833-d399098180a9">
 
 2. After downloading Node JS, finish up with the basic setting.
-<img align="left" src="https://github.com/NickKhunapoj/myFridge/assets/141995852/73739c57-e380-4045-ba87-12ee1ae1067c">
+<img src="https://github.com/NickKhunapoj/myFridge/assets/141995852/73739c57-e380-4045-ba87-12ee1ae1067c">
 
 And then, congratulations! Now you can use Node JS to execute your application!
 
 ## Visual Studio Code 
 > Visual Studio Code or VS Code is a worldwide program that can execute a lot of programming languages.
+
 1. Go to [Visual Studio Code Website](https://code.visualstudio.com/) and select Download for Windows.
 <img align="left" src="https://github.com/NickKhunapoj/myFridge/assets/141995852/f93ec4c1-4dcf-4798-8900-a86111b806bc">
 
@@ -36,3 +37,5 @@ And then, congratulations! Now you can use VS Code to execute your application!
 3. You have to fill in credentials in all blocks and click continue to create an account
 <img align="left" src="https://github.com/NickKhunapoj/myFridge/assets/141995852/90c7e306-1955-4ec7-b46b-0ed6b7a4abc4">
 And then, congratulations! Now you can continue to use Discord as a communication app and cooperate with your group work.
+
+
