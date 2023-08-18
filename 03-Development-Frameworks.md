@@ -1,10 +1,10 @@
 # Development Framework
 
-**We use our own tech stack, DAMN.**
-* D -> Django as a back-end web framework
-* A -> Angular as a front-end framework
+**We use our own tech stack, MAND.**
 * M -> MongoDB as No SQL Database
+* A -> Angular as a front-end framework
 * N -> Node.js as an open-source cross-platform server
+* D -> Django as a back-end web framework
 
 For the front end, we use **Angular CLI**. For the back end, we use **Django**.
 ## How to install and run Angular CLI
